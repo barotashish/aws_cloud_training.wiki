@@ -1,11 +1,13 @@
 ### AWS Global Infrastructure 
 
-As of today - 21st October 2021 AWS has: 
+AWS Cloud has millions of the users across the world. They are serving in 245+ countries and many territories as of today.
+
+As of today - 21-October-2021 AWS has: 
 
 * 25 Regions
 * 81 Availability Zones
 * 108 Direct Connect Locations 
-* 215+ Edge locations 
+* 275+ Edge locations 
 
 ### AWS Region
 
