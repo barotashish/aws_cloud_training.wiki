@@ -1,6 +1,6 @@
 **Linux Fundamentals**
 
-**AWS Cloud Computing **
+**AWS Cloud Computing**
 
 **Git**
 
