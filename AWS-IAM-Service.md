@@ -10,7 +10,7 @@
 
 * root account has **Full access of entire AWS account**
 
-* Always use strong password for your **“AWS root account” **
+* Always use strong password for your **AWS root account**
 
 * Configure MFA for your “AWS root account” 
 
