@@ -22,8 +22,6 @@
 3. How to configure MFA with our IAM User in AWS Cloud Infrastructure?
 4. How we can configure password policies for our IAM users in AWS Cloud? 
 
-
-Feel free to reach us if you have any doubt in any of above questions at - feeldevops@gmail.com 
-
+Feel free to reach us if you have any doubt in any of above questions. 
 
 Thank you for visiting our wiki page. Share with others ! 
