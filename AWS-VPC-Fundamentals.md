@@ -2,7 +2,7 @@
 
 1. Whenever you create new AWS Free Tier account, 1 VPC is created for your account
 
-2. This VPC is known as **“Default VPC”** (We should rename it, as by default it is not updated, check in your AWS Management console) 
+2. This VPC is known as **Default VPC** (We should rename it, as by default it is not updated, check in your AWS Management console) 
 
 3. There will be `**1 default VPC in every region**` (We can check in AWS Management console) 
 
